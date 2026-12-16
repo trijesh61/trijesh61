@@ -83,7 +83,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=trijesh61&theme=tokyo-night&hide_border=true&area=true&color=00E7FF&line=00E7FF&point=ffffff" width="85%" alt="Activity Graph" />
+  <img src="https://gitshine.com/graph?username=trijesh61&theme=tokyo-night&hide_border=true&area=true&color=00E7FF&line=00E7FF&point=ffffff" width="85%" alt="GitHub Activity Graph" />
 </p>
 
 <p align="center">
