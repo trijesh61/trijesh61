@@ -1,7 +1,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Outfit&size=30&duration=3000&pause=500&color=00E7FF&center=true&vCenter=true&width=900&lines=Welcome+to+My+GitHub+Profile!;AI+Engineer+%7C+GenAI+Engineer+%F0%9F%A4%96;Machine+Learning+Engineer+%7C+Data+Scientist+%F0%9F%A7%A0;Data+Analyst+%7C+Python+Developer+%7C+SQL;AI+%26+Data+Science+Graduate+%7C+2026;Turning+Data+into+Intelligent+Solutions;Open+for+Projects+%26+Collaborations+%F0%9F%A4%9D)](https://github.com/trijesh61)
 
-<h1 align="center">Hello, I'm Trijesh Kondapuram 👋</h1>
+<h1 align="center">Hello, I'm Trijesh Kondapuram 👋</h1> 
 
 --- 
 
