@@ -19,7 +19,7 @@
 - 📫 Reach me via email: **[trijeshkondapuram1@gmail.com](mailto:trijeshkondapuram1@gmail.com)**.
 - 💡 Fun Fact: I believe *Data → Intelligence → Innovation → Impact* 🚀
 
----
+--- 
 
 ### 🛠️ Technologies and Tools I Use
 
